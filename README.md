@@ -105,9 +105,9 @@
 ---
 
 <div align="center">
-  <sub><code>15°C &bull; broken clouds &bull; Moradabad</code></sub>
+  <sub><code>10°C &bull; clear sky &bull; Moradabad</code></sub>
   <br/>
-  <sub>Last updated: <code>Thursday, 31 December at 7:12 pm IST</code></sub>
+  <sub>Last updated: <code>Friday, 1 January at 4:28 am IST</code></sub>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=anchitgupt&color=00E7C0&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
 </div>
